@@ -1,0 +1,101 @@
+import { StyleSheet } from 'react-native';
+
+export default StyleSheet.create({
+  container: { flex: 1, backgroundColor: '#F1F1F5' },
+  header: {
+    paddingHorizontal: 25,
+    paddingTop: 55,
+    paddingBottom: 20,
+    backgroundColor: '#5B1E82',
+    borderBottomLeftRadius: 30,
+    borderBottomRightRadius: 30,
+  },
+  title: { color: '#FFF', fontSize: 26, fontWeight: 'bold' },
+  subtitle: { color: '#E1BEE7', marginTop: 4 },
+
+  content: { padding: 20, paddingBottom: 200 },
+
+  emptyCard: {
+    backgroundColor: '#FFF',
+    borderRadius: 18,
+    padding: 28,
+    alignItems: 'center',
+    elevation: 1,
+  },
+  emptyTitle: {
+    color: '#333',
+    fontSize: 17,
+    fontWeight: 'bold',
+    marginTop: 10,
+  },
+  emptyText: { color: '#666', textAlign: 'center', marginTop: 6 },
+
+  taskItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#FFF',
+    borderRadius: 14,
+    padding: 14,
+    marginBottom: 10,
+    elevation: 1,
+  },
+  checkbox: {
+    width: 26,
+    height: 26,
+    borderRadius: 13,
+    borderWidth: 2,
+    borderColor: '#5B1E82',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: 12,
+  },
+  checkboxOn: { backgroundColor: '#7B6CF6' },
+  taskTitle: { color: '#333', fontSize: 16, fontWeight: '500' },
+  taskTitleDone: { color: '#999', textDecorationLine: 'line-through' },
+  taskPrazo: { color: '#666', fontSize: 12, marginTop: 2 },
+  taskPrazoAtrasado: { color: '#E53935', fontWeight: 'bold' },
+
+  deleteBtn: { padding: 6 },
+
+  composer: {
+    position: 'absolute',
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: '#FFF',
+    padding: 16,
+    paddingBottom: 30,
+    borderTopWidth: 1,
+    borderTopColor: '#EEE',
+  },
+  composerRow: { flexDirection: 'row', alignItems: 'center' },
+  inputTitulo: {
+    flex: 1,
+    backgroundColor: '#F1F3F5',
+    padding: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#EEE',
+  },
+  inputPrazo: {
+    width: 110,
+    backgroundColor: '#F1F3F5',
+    padding: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#EEE',
+    marginLeft: 8,
+  },
+  addBtn: {
+    backgroundColor: '#7B6CF6',
+    paddingHorizontal: 18,
+    paddingVertical: 12,
+    borderRadius: 12,
+    marginLeft: 8,
+    justifyContent: 'center',
+  },
+  addBtnText: { color: '#FFF', fontWeight: 'bold' },
+
+  errorText: { color: '#E53935', marginTop: 8 },
+  loadingWrap: { paddingTop: 40, alignItems: 'center' },
+});

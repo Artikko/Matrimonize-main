@@ -1,0 +1,28 @@
+message: Please cite this software using these metadata.
+title: Matrimonize
+authors:
+  - family-names: Carvalho
+    given-names: Arthur Pádua de
+  - family-names: Pereira
+    given-names: Fabio Camilo 
+  - family-names: Araujo
+    given-names: Gabriel Acarete de
+  - family-names: Sousa
+    given-names: Hugo Marques de Jesus
+  - family-names: Mello
+    given-names: João Ricardo Rezende Vaz de Mello
+  - family-names: Reis
+    given-names: Kaue Alves dos
+  - family-names: Maia
+    given-names: Poliana dos Santos
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Bezerra
+    given-names: Sinaide
+keywords:
+  - Lista casamento
+  - 
+repository-code: https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2026-1-e3-proj-mov-t8-g4-matrimonize/
+version: 1.0.0
+
+date-released: 2023-10-31
